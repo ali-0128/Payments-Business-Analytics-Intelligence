@@ -8,7 +8,7 @@
 | | |
 |---|---|
 | **Tools** | Python (pandas, matplotlib) · Power Query (Excel) · SQL Server (T‑SQL, SSMS) |
-| **Data** | 8 tables · 1,002,000 raw transactions · 1,200 merchants · 2023‑01 → 2026‑09 |
+| **Data** | 8 tables · 1,002,000 raw transactions · 1,200 merchants · 2023‑01 → 2026‑09 https://drive.google.com/drive/folders/1Ns4GZzM7pj4JNUu2Rbl9QBQXas4mLqN4?usp=drive_link|
 | **Deliverables** | EDA report · Power Query documentation · SQL documentation + ERD + Views · Data Dictionary |
 | **Status** | Precedes projects 2–6 (the foundation for all of them) |
 
