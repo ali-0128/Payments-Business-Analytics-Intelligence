@@ -71,7 +71,7 @@ Of the 262 activated merchants tagged *Churned* or *Suspended*, 244 are also ina
 | Does retention differ by payment model? | Retention: POS **81.6%** · Omnichannel 80.6% · **Online 74.2%** (churn 18.4% · 19.4% · 25.8%). | [S] |
 | Does churn differ by city? | Mildly: Port Said 25.9% (54 merchants) · Giza 22.3% · Mansoura 22.1% · Cairo 21.4% · Hurghada 20.3% · Alexandria 19.7% · Tanta 19.5% · Assiut 18.8%. Differences are small; many city × industry cells have fewer than 10 merchants (8 of 48). | [S] |
 
-![Churn drivers](images/supp_01_churn_drivers.png)
+![Churn drivers](Images/supp_01_churn_drivers.png)
 
 ### 4.2 Risk signals
 
@@ -145,22 +145,22 @@ flowchart LR
 1. **SQL Server:** `vw_Project_Merchant_Churn` aggregates transactions and terminals per merchant and computes days since the last transaction; `vw_Onboarding` supplies onboarding speed and compliance.
 2. **Power Query** (`Merchant_Churn` query): `Source → Removed Duplicates → Replaced Value ×10 → Filtered Rows`. The ten replace steps standardise inconsistent industry and city spellings (the issue documented in Project 1).
 
-![Power Query](images/power_query.png)
+![Power Query](Images/power_query.png)
 
 3. **Data model:** `Merchant_Churn` ↔ `Onboarding`, one-to-one on `Merchant_ID`, filtering in both directions; plus the `All_Measures` table.
 
-![Data model](images/data_model.png)
+![Data model](Images/data_model.png)
 
 4. **DAX measures (`All_Measures`):** Active_Merchants · ARPM · At_Risk_Merchants_Count · Average_Transaction_Frequency · Avg TPV · Avg_Inactivity_Duration · Churned Merchants · Churned_Followup_Count · Churned_Merchants · LTV · Merchant_Churn_Rate · Recovery_Rate · Retention_Rate · Total Merchants · Total_TPV · TPV_Before_Churn.
 
-![Measures](images/measures.png)
+![Measures](Images/measures.png)
 
 5. **Report:** a storytelling flow — *what happened* (overview) → *why / who is at risk* (diagnostic) → *who to call* (action list).
 
 ## 8. Report Pages
 
 ### Page 1 — Executive Overview
-![Overview](images/page1_executive_overview.png)
+![Overview](Images/page1_executive_overview.png)
 - KPI cards: Total Merchants 1,200 · Churned 265 · Active 935 · Retention 78% · Churn 22%.
 - *Merchant Status Distribution* shows the **status field** (Active 74% · Churned 18% · Suspended 8%) — a different definition from the activity-based KPIs.
 - *Churn vs Retention by Month* groups merchants by the **calendar month of their activation date** (all years combined): it shows seasonality in *when merchants were activated*, not when they churned.
@@ -168,14 +168,14 @@ flowchart LR
 - Slicers: City · Merchant_Type · Year.
 
 ### Page 2 — Diagnostic & Risk Analysis
-![Diagnostic](images/page2_diagnostic_risk.png)
+![Diagnostic](Images/page2_diagnostic_risk.png)
 - Cards: average inactivity 526 days · 701 technical incidents (lifetime, all merchants) · TPV before churn EGP 73.68M.
 - Bubble chart: days since last transaction vs TPV, sized by revenue, coloured by segment. The big bubble at ≈110 days and EGP 10.7M is MERCH‑00889.
 - *Avg Transaction and Avg TPV by Status*: Active merchants average EGP 1.175M TPV against 0.261M (Suspended) and 0.226M (Churned).
 - Matrix of acquisition channel × status with merchant counts, churned counts and inactivity.
 
 ### Page 3 — Actionable CRM / Retention List
-![CRM list](images/page3_crm_retention_list.png)
+![CRM list](Images/page3_crm_retention_list.png)
 - Merchant-level table: `Merchant_ID`, `Total_TPV`, days since last transaction, with conditional formatting; slicers City · Industry · Segment.
 
 ## 9. Key Findings
