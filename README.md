@@ -10,7 +10,7 @@
 | **Dataset** | 8 tables in SQL Server (`PaymentsDB`) · 1,000,000 transactions · 1,200 merchants · 1,327 terminals · 300 sales opportunities · Jan 2023 → Sep 2026 |
 | **Tools** | SQL Server · Power Query · Power BI (DAX) · Excel · Python (pandas, statsmodels) |
 | **Delivered** | 6 projects · 16 report and dashboard pages · 121 DAX measures · 1 forecasting notebook · full documentation for each |
-| **Author** | Ali — Data Analyst, Cairo · [GitHub](https://github.com/ali-0128) · [Portfolio](https://ali-0128.github.io/Portfolio) |
+| **Author** | Ali — Data Analyst, Cairo · [GitHub](https://github.com/ali-0128) · [Portfolio](https://ali-0128.github.io/Portfolio) · [Fintech-Portfolio](https://ali-0128.github.io/fintech-portfolio/)|
 
 > **A note on the data.** The dataset is **synthetic**, modelled on a payments business in Egypt, so the numbers are illustrative. The methods, definitions, checks and trade-offs are the real work — and each project says plainly where the data limits what can be concluded.
 
@@ -26,12 +26,12 @@
 
 | # | The question | One finding | Project |
 |---|---|---|---|
-| 1 | Can we trust the data? | **2,000 duplicate transactions inflated TPV by EGP 2.17M.** After cleaning, merchant revenue reconciles to transaction data for **1,180 of 1,200 merchants** (581 before). | [Audit & EDA](Project1_Payments_Audit_EDA/04_Project_Documentation.md) |
-| 2 | Where do we make money? | **Enterprise merchants carry 47% of volume but only 26% of gross profit** — their take rate is 1.23% against 2.45% for Micro, while direct cost per EGP is lower. The margin gap is a pricing effect, not a cost problem. | [Performance & Profitability](Project2_Performance_Profitability/README.md) |
-| 3 | Why do payments fail? | The decline rate is **7.65% and falling every year** (8.9% → 6.9%). E‑commerce declines at **3× the POS rate**; night‑time declines are driven by fraud rules, not by customers; only **38%** of declines are operationally addressable, and recovering a quarter of them is worth about EGP 0.16M of revenue. | [Decline Analysis](Project3_Decline_Analysis/README.md) |
-| 4 | Who are we losing? | About **one in five activated merchants churns** (60 days without a transaction) and almost none return — 7 of 1,152. **Onboarding longer than 14 days nearly doubles churn** (29–33% vs 16–17%). 48 recent losses hold EGP 26M of TPV. | [Churn & Retention](Project4_Merchant_Churn/README.md) |
-| 5 | Where will growth come from? | TPV growth is slowing (**+103% → +76% → +44%**), and **72% of the latest gain comes from merchants already on the platform**. Channel quality matters more than volume: 84% of Direct Sales merchants stay active against 69% for Digital Marketing. | [Growth & Expansion](Project5_Merchant_Growth/README.md) |
-| 6 | How much should we plan for? | A Holt‑Winters model cuts forecast error from **18% to about 4%** on months it never saw. Next 12 months: **EGP 635M (+25%)**, with a realistic error of 7–9% over the full year. | [TPV Forecasting](Project6_TPV_Forecasting/README.md) |
+| 1 | Can we trust the data? | **2,000 duplicate transactions inflated TPV by EGP 2.17M.** After cleaning, merchant revenue reconciles to transaction data for **1,180 of 1,200 merchants** (581 before). | [Audit & EDA](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_1_Payments_Dataset_%20Data_Audit_%26_EDA_Cleaning_DB) |
+| 2 | Where do we make money? | **Enterprise merchants carry 47% of volume but only 26% of gross profit** — their take rate is 1.23% against 2.45% for Micro, while direct cost per EGP is lower. The margin gap is a pricing effect, not a cost problem. | [Performance & Profitability](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_2_Payments_Performance_%26_Profitability) |
+| 3 | Why do payments fail? | The decline rate is **7.65% and falling every year** (8.9% → 6.9%). E‑commerce declines at **3× the POS rate**; night‑time declines are driven by fraud rules, not by customers; only **38%** of declines are operationally addressable, and recovering a quarter of them is worth about EGP 0.16M of revenue. | [Decline Analysis](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_3_Transaction_Decline_Analysis_%26_Revenue_Recovery) |
+| 4 | Who are we losing? | About **one in five activated merchants churns** (60 days without a transaction) and almost none return — 7 of 1,152. **Onboarding longer than 14 days nearly doubles churn** (29–33% vs 16–17%). 48 recent losses hold EGP 26M of TPV. | [Churn & Retention](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_4_Merchant_Churn_%26_Retention_Analytics) |
+| 5 | Where will growth come from? | TPV growth is slowing (**+103% → +76% → +44%**), and **72% of the latest gain comes from merchants already on the platform**. Channel quality matters more than volume: 84% of Direct Sales merchants stay active against 69% for Digital Marketing. | [Growth & Expansion](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_5_Merchant_Growth_%26_Revenue_Expansion) |
+| 6 | How much should we plan for? | A Holt‑Winters model cuts forecast error from **18% to about 4%** on months it never saw. Next 12 months: **EGP 635M (+25%)**, with a realistic error of 7–9% over the full year. | [TPV Forecasting](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_6_TPV_Forecasting_%26_Business_Planning) |
 
 ## How the six fit together
 
@@ -53,7 +53,7 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 ## The Six Projects
 
 ### 1 · Payments Dataset — Data Audit & Exploratory Data Analysis
-[Open the project](Project1_Payments_Audit_EDA/04_Project_Documentation.md) · **Python · Power Query · SQL Server**
+[Open the project](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_1_Payments_Dataset_%20Data_Audit_%26_EDA_Cleaning_DB) · **Python · Power Query · SQL Server**
 
 - **Business problem:** reports built on duplicated or inconsistent data mislead decisions about pricing, expansion and budgets.
 - **Data:** all 8 tables (raw, 1,002,000 transactions).
@@ -61,7 +61,7 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 - **Shows:** data quality discipline, reconciliation across tables, data modelling, SQL.
 
 ### 2 · Payments Performance & Profitability Analytics
-[Open the project](Project2_Performance_Profitability/README.md) · **SQL Server · Power Query · DAX · Power BI**
+[Open the project](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_2_Payments_Performance_%26_Profitability) · **SQL Server · Power Query · DAX · Power BI**
 
 - **Business problem:** a payments company can process a large volume and still be unprofitable or operationally unhealthy.
 - **Data:** merchants, transactions, revenue, pricing, terminals, onboarding, sales, budget.
@@ -69,7 +69,7 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 - **Shows:** KPI design, financial analysis, DAX, dashboard storytelling.
 
 ### 3 · Transaction Decline Analysis & Revenue Recovery
-[Open the project](Project3_Decline_Analysis/README.md) · **SQL Server · Excel**
+[Open the project](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_3_Transaction_Decline_Analysis_%26_Revenue_Recovery) · **SQL Server · Excel**
 
 - **Business problem:** declines hurt merchant experience, but not every decline should be prevented — some protect against fraud.
 - **Data:** 74,968 declined transactions, merchant dimension, monthly summary.
@@ -77,7 +77,7 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 - **Shows:** problem framing, counts versus rates, Excel modelling, scenario analysis.
 
 ### 4 · Merchant Churn & Retention Analytics
-[Open the project](Project4_Merchant_Churn/README.md) · **SQL Server · Power Query · DAX · Power BI**
+[Open the project](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_4_Merchant_Churn_%26_Retention_Analytics) · **SQL Server · Power Query · DAX · Power BI**
 
 - **Business problem:** losing a merchant after activation costs volume and revenue and forces a new acquisition; the harder task is spotting merchants who are fading *before* they stop.
 - **Data:** a merchant‑level view (26 columns) plus onboarding.
@@ -85,7 +85,7 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 - **Shows:** operational definitions, denominator and reference‑date discipline, driver analysis, early‑warning design.
 
 ### 5 · Merchant Growth & Revenue Expansion Analytics
-[Open the project](Project5_Merchant_Growth/README.md) · **SQL Server · Power Query · DAX · Power BI**
+[Open the project](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_5_Merchant_Growth_%26_Revenue_Expansion) · **SQL Server · Power Query · DAX · Power BI**
 
 - **Business problem:** a large merchant base does not guarantee growth; the company must find the most viable sources of it.
 - **Data:** a merchant growth view, the sales pipeline, transactions.
@@ -93,7 +93,7 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 - **Shows:** growth decomposition, cohort and channel analysis, pipeline risk, knowing what the data cannot show.
 
 ### 6 · TPV Forecasting & Business Planning
-[Open the project](Project6_TPV_Forecasting/README.md) · **SQL Server · Python (pandas, statsmodels, scikit‑learn)**
+[Open the project](https://github.com/ali-0128/Payments-Business-Analytics-Intelligence/tree/main/Project_6_TPV_Forecasting_%26_Business_Planning) · **SQL Server · Python (pandas, statsmodels, scikit‑learn)**
 
 - **Business problem:** inaccurate volume forecasts lead to poor liquidity, capacity and budget decisions.
 - **Data:** 45 months of approved transactions, aggregated by day, week, month and channel.
@@ -115,7 +115,7 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 | Sales | opportunity | 300 | Standalone |
 | Budget | department × month | 225 | Standalone |
 
-![Database diagram](Project1_Payments_Audit_EDA/charts/ssms_database_diagram.png)
+![Database diagram](Project_1_Payments_Dataset_%20Data_Audit_&_EDA_Cleaning_DB/3_Payment_Database_SQL/database_diagram.png)
 
 ### Metric rules used in every project
 
@@ -141,12 +141,12 @@ The projects hand findings to each other: the decline analysis (3) shows E‑com
 
 | | |
 |---|---|
-| ![Performance](Project2_Performance_Profitability/images/page1_overview.png) | ![Declines](Project3_Decline_Analysis/images/dashboard.png) |
+| ![Performance](Project_2_Payments_Performance_&_Profitability/images/page1_overview.png) | ![Declines](Project_3_Transaction_Decline_Analysis_&_Revenue_Recovery/Payments_Decline_&_Merchant_Risk_Analytics_dashboard.png) |
 | **2 · Performance** — volume, profit and approval health | **3 · Declines** — reasons, channels and merchant risk |
-| ![Churn](Project4_Merchant_Churn/images/page1_executive_overview.png) | ![Growth](Project5_Merchant_Growth/images/page1_growth_overview.png) |
+| ![Churn](Project_4_Merchant_Churn_&_Retention_Analytics/Images/page1_executive_overview.png) | ![Growth](Project_5_Merchant_Growth_&_Revenue_Expansion/images/page1_growth_overview.png) |
 | **4 · Churn** — who we are losing | **5 · Growth** — where growth comes from |
 
-![Forecast](Project6_TPV_Forecasting/images/08_final_forecast.png)
+![Forecast](Project_6_TPV_Forecasting_&_Business_Planning/images/08_final_forecast.png)
 *6 · Forecast — the next 12 months with a stated error range*
 
 ---
@@ -206,4 +206,4 @@ These habits show up in every project:
 ## Contact
 
 **Ali** — Data Analyst · Cairo, Egypt
-[GitHub](https://github.com/ali-0128) · [Portfolio](https://ali-0128.github.io/Portfolio) · LinkedIn: *(add)* · Email: *(add)*
+[GitHub](https://github.com/ali-0128) · [Portfolio](https://ali-0128.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/alirabie0128/ ) · [Email](alirabie0128@gmail.com)
